@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main(){
-    std::cout <<"hello world!" << std::endl;
+    std::cout <<"Hello hotpot2027!" << std::endl;
     return 0;
 }
